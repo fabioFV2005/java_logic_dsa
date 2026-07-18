@@ -1,12 +1,9 @@
-package org.example;
+package org.example.exercises;
 
 import java.io.IOException;
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 
-public class ReverVowelsOfAString {
-
+public class ReverseVowelsOfString {
 
     private static boolean isVowel(char c){
         c = Character.toLowerCase(c);
