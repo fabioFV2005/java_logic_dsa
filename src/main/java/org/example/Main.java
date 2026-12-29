@@ -4,18 +4,27 @@ import java.util.*;
 
 public class Main {
 
-
     public static void main(String[] args) throws IOException {
         Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-        String pangram = sc.next().toLowerCase();
-        Set<Character> chars = new HashSet<>();
+        int n;
+        Set<Integer> uniqueLevels = new HashSet<>();
 
-        for (char c : pangram.toCharArray()) {
-            chars.add(c);
+        n = sc.nextInt();
+        int p = sc.nextInt();
+        for(int i = 0 ; i < p; i++){
+            uniqueLevels.add(sc.nextInt());
+        }
+        int q = sc.nextInt();
+        for (int i = 0; i < q; i++){
+            uniqueLevels.add(sc.nextInt());
         }
 
-        System.out.println(chars.size() == 26 ? "YES" : "NO");
+        System.out.println(
+                uniqueLevels.size() == n
+                        ? "I become the guy."
+                        : "Oh, my keyboard!"
+        );
         sc.close();
+
     }
 }
