@@ -1,5 +1,4 @@
 package org.example;
-
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -10,28 +9,17 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         Scanner sc = new Scanner(System.in);
-        int value, cant=0;
-        value = sc.nextInt();
-        while (true){
-            if( value >= 100  ){
-                cant++;
-                value -= 100;
-            }else if (value >= 20){
-                cant++;
-                value -= 20;
-            }else if(value >= 10){
-                cant++;
-                value -= 10;
-            }else if(value >= 5){
-                cant++;
-                value -= 5;
-            }else{
-                cant += value;
-                break;
+        int k,l,m,n,d, damagedDragons=0;
+        k = sc.nextInt();
+        l = sc.nextInt();
+        m = sc.nextInt();
+        n = sc.nextInt();
+        d = sc.nextInt();
+        for(int i = 1; i <= d; i++){
+            if(i % k ==0 ||i % l ==0||i % m ==0||i % n ==0){
+                damagedDragons++;
             }
         }
-        System.out.println(cant);
-
-
+        System.out.println(damagedDragons);
     }
 }
