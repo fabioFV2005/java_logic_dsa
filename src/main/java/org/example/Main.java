@@ -9,20 +9,19 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         Scanner sc = new Scanner(System.in);
-        String polyhedron;
-        int n = sc.nextInt();
-        int faces=0;
-        for (int i = 0; i < n; i++) {
-            polyhedron = sc.next();
-            if(polyhedron.equals("Tetrahedron")) faces+=4;
-            if(polyhedron.equals("Cube")) faces+=6;
-            if(polyhedron.equals("Octahedron")) faces+=8;
-            if(polyhedron.equals("Dodecahedron")) faces+=12;
-            if(polyhedron.equals("Icosahedron")) faces+=20;
+        int a, b, c;
+        boolean control;
+        int testCases = sc.nextInt();
+        for (int i = 0; i < testCases; i++) {
+            control = false;
+            a = sc.nextInt();
+            b = sc.nextInt();
+            c = sc.nextInt();
+            if(a == b + c) control = true;
+            if(b == a + c) control = true;
+            if(c == b + a) control = true;
+            System.out.println(control ? "YES":"NO");
         }
-        System.out.println(faces);
         sc.close();
-
-
     }
 }
