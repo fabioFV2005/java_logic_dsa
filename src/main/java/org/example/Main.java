@@ -9,17 +9,20 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         Scanner sc = new Scanner(System.in);
-        int k,l,m,n,d, damagedDragons=0;
-        k = sc.nextInt();
-        l = sc.nextInt();
-        m = sc.nextInt();
-        n = sc.nextInt();
-        d = sc.nextInt();
-        for(int i = 1; i <= d; i++){
-            if(i % k ==0 ||i % l ==0||i % m ==0||i % n ==0){
-                damagedDragons++;
-            }
+        String polyhedron;
+        int n = sc.nextInt();
+        int faces=0;
+        for (int i = 0; i < n; i++) {
+            polyhedron = sc.next();
+            if(polyhedron.equals("Tetrahedron")) faces+=4;
+            if(polyhedron.equals("Cube")) faces+=6;
+            if(polyhedron.equals("Octahedron")) faces+=8;
+            if(polyhedron.equals("Dodecahedron")) faces+=12;
+            if(polyhedron.equals("Icosahedron")) faces+=20;
         }
-        System.out.println(damagedDragons);
+        System.out.println(faces);
+        sc.close();
+
+
     }
 }
